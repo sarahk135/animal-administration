@@ -1,0 +1,32 @@
+{
+    "name": "sarahk135/animal-administration",
+    "description": "Animal Administration - Extension for the administration of shelter animals.",
+    "type": "typo3-cms-extension",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Sarah Klose",
+            "email": "sarah.p.klose@proton.me"
+        }
+    ],
+    "require": {
+        "typo3/cms-core": "^14"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sarahk135\\AnimalAdministration\\": "Classes/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "typo3/class-alias-loader": true,
+            "typo3/cms-composer-installers": true
+        },
+        "sort-packages": true
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "animal_administration"
+        }
+    }
+}

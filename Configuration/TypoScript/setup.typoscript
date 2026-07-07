@@ -1,0 +1,13 @@
+plugin.tx_animaladministration_animallist {
+    view {
+        templateRootPaths.0 = EXT:animal_administration/Resources/Private/Templates/
+        templateRootPaths.10 = {$plugin.tx_animaladministration_animallist.view.templateRootPath}
+        partialRootPaths.0 = EXT:animal_administration/Resources/Private/Partials/
+        partialRootPaths.10 = {$plugin.tx_animaladministration_animallist.view.partialRootPath}
+        layoutRootPaths.0 = EXT:animal_administration/Resources/Private/Layouts/
+        layoutRootPaths.10 = {$plugin.tx_animaladministration_animallist.view.layoutRootPath}
+    }
+
+}
+
+

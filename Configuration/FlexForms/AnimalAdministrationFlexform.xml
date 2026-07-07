@@ -1,0 +1,83 @@
+<T3DataStructure>
+    <sheets>
+        <sDEF>
+            <ROOT>
+                <sheetTitle>
+                     LLL:EXT:animal_administration/Resources/Private/Language/locallang_flexform.xlf:sheet.animalSettings
+                </sheetTitle>
+                <type>array</type>
+                <el>
+                    <settings.animalType>
+                        <label>LLL:EXT:animal_administration/Resources/Private/Language/locallang_flexform.xlf:settings.animalType.label</label>
+                        <description>LLL:EXT:animal_administration/Resources/Private/Language/locallang_flexform.xlf:settings.animalType.description</description>
+                        <config>
+                            <type>select</type>
+                            <renderType>selectMultipleSideBySide</renderType>
+                            <foreign_table>tx_animaladministration_domain_model_animaltype</foreign_table>
+                            <minitems>1</minitems>
+                            <maxitems>999</maxitems>
+                        </config>
+                    </settings.animalType>
+                    <settings.status>
+                        <label>LLL:EXT:animal_administration/Resources/Private/Language/locallang_flexform.xlf:settings.status.label</label>
+                        <description>Es werden nur Tiere mit den ausgewählten Status angezeigt.</description>
+                        <config>
+                            <type>select</type>
+                            <renderType>selectMultipleSideBySide</renderType>
+                            <items>
+                                <numIndex index="0">
+                                    <label>LLL:EXT:animal_administration/Resources/Private/Language/locallang.xlf:status_available</label>
+                                    <value>available</value>
+                                </numIndex>
+                                <numIndex index="1">
+                                    <label>LLL:EXT:animal_administration/Resources/Private/Language/locallang.xlf:status_on_hold</label>
+                                    <value>on_hold</value      >
+                                </numIndex>
+                                <numIndex index="2">
+                                    <label>LLL:EXT:animal_administration/Resources/Private/Language/locallang.xlf:status_missing</label>
+                                    <value>missing</value>
+                                </numIndex>
+                                <numIndex index="3">
+                                    <label>LLL:EXT:animal_administration/Resources/Private/Language/locallang.xlf:status_found</label>
+                                    <value>found</value>
+                                </numIndex>
+                                <numIndex index="4">
+                                    <label>LLL:EXT:animal_administration/Resources/Private/Language/locallang.xlf:status_adopted</label>
+                                    <value>adopted</value>
+                                </numIndex>
+                                <numIndex index="5">
+                                    <label>LLL:EXT:animal_administration/Resources/Private/Language/locallang.xlf:status_deceased</label>
+                                    <value>deceased</value>
+                                </numIndex>
+                            </items>
+                            <minitems>1</minitems>
+                            <maxitems>999</maxitems>
+                        </config>
+                    </settings.status>
+                    <settings.storagePID>
+                        <label>LLL:EXT:animal_administration/Resources/Private/Language/locallang_flexform.xlf:settings.storagePID.label</label>
+                        <description>LLL:EXT:animal_administration/Resources/Private/Language/locallang_flexform.xlf:settings.storagePID.description</description>
+                        <config>
+                            <type>group</type>
+                            <allowed>pages</allowed>
+                            <size>5</size>
+                            <minitems>0</minitems>
+                            <maxitems>999</maxitems>
+                        </config>
+                    </settings.storagePID>
+                    <settings.detailPage>
+                        <label>LLL:EXT:animal_administration/Resources/Private/Language/locallang_flexform.xlf:settings.detailPage.label</label>
+                        <description>LLL:EXT:animal_administration/Resources/Private/Language/locallang_flexform.xlf:settings.detailPage.description</description>
+                        <config>
+                            <type>group</type>
+                            <allowed>pages</allowed>
+                            <size>1</size>
+                            <minitems>1</minitems>
+                            <maxitems>1</maxitems>
+                        </config>
+                    </settings.detailPage>
+                </el>
+            </ROOT>
+        </sDEF>
+    </sheets>
+</T3DataStructure>

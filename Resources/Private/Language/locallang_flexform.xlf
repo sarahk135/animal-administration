@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+    <file source-language="en" datatype="plaintext" original="messages" date="2026-07-03UTC13:47:110">
+        <header>
+            <authorName>Sarah</authorName>
+            <authorEmail>sarah.p.klose@proton.me</authorEmail>
+        </header>
+        <body>
+			<trans-unit id="sheet.animalSettings">
+                <source>Animal Plugin Settings</source>
+            </trans-unit>
+
+            <trans-unit id="settings.animalType.label">
+                <source>Animal type</source>
+            </trans-unit>
+
+            <trans-unit id="settings.animalType.description">
+                <source>Only animals of the chosen type will be displayed.</source>
+            </trans-unit>
+
+            <trans-unit id="settings.status.label">
+                <source>Status</source>
+            </trans-unit>
+
+            <trans-unit id="settings.status.description">
+                <source>Only animals with the selected statuses will be displayed.</source>
+            </trans-unit>
+
+            <trans-unit id="settings.storagePID.label">
+                <source>Storage folder</source>
+            </trans-unit>
+
+            <trans-unit id="settings.storagePID.description">
+                <source>Folder(s) containing the animal records.</source>
+            </trans-unit>
+
+            <trans-unit id="settings.detailPage.label">
+                <source>Detail view page</source>
+            </trans-unit>
+
+            <trans-unit id="settings.detailPage.description">
+                <source>Page containing the detail view plugin.</source>
+            </trans-unit>
+		</body>
+	 </file>
+</xliff>

@@ -1,0 +1,10 @@
+plugin.tx_animaladministration_animallist {
+    view {
+        templateRootPath = EXT:animal_administration/Resources/Private/Templates/
+        partialRootPath = EXT:animal_administration/Resources/Private/Partials/
+        layoutRootPath = EXT:animal_administration/Resources/Private/Layouts/
+    }
+
+}
+
+

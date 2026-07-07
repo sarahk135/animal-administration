@@ -1,0 +1,19 @@
+name: sarahk135/animal-administration
+label: Animal Administration
+
+routeEnhancers:
+  AnimalPlugin:
+    type: Extbase
+    extension: AnimalAdministration
+    plugin: AnimalDetailview
+    routes:
+      - routePath: '/{animal}'
+        _controller: 'Animal::show'
+        _arguments:
+          animal: animal
+
+    aspects:
+      animal:
+        type: PersistedAliasMapper
+        tableName: tx_animaladministration_domain_model_animal
+        routeFieldName: slug

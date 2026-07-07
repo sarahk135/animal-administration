@@ -1,0 +1,98 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:asset.css identifier="animalPluginCss" href="{f:uri.resource(path: 'Css/main.css')}" />
+<f:asset.script identifier="fontawesomeJs" src="{f:uri.resource(path: 'JavaScript/fontawesome.js')}" />
+<f:asset.script identifier="animalGalleryJs" src="{f:uri.resource(path: 'JavaScript/gallery.js')}" />
+
+
+<div class="animal_detailview">
+    <h1>{animal.name}</h1>
+
+    <div class="animal-gallery">
+
+        <div id="animal-gallery__main">
+            <f:image image="{animal.image.0}" id="mainImage" width="800" />
+        </div>
+
+        <div class="animal-gallery__thumbs">
+            <f:for each="{animal.image}" as="img" iteration="i">
+                <f:image image="{img}" width="300" class="thumb" additionalAttributes="{
+                    'data-full': '{f:uri.image(image: img, width: 800)}'
+                }" />
+            </f:for>
+        </div>
+
+    </div>
+
+    <f:if condition="{animal.warning}">
+        <div class="warning__detailview">
+            <p><i class="fa-solid fa-triangle-exclamation fa-2xl" style="color:rgb(158, 18, 18); "></i>{animal.warning}
+            </p>
+        </div>
+    </f:if>
+
+    <f:if condition="{animal.notice}">
+        <div class="notice__detailview">
+            <p><i class="fa-solid fa-exclamation fa-2xl" style="color:rgb(158, 102, 18); "></i>{animal.notice}</p>
+        </div>
+
+    </f:if>
+
+    <f:format.html>{animal.description}</f:format.html>
+
+    <div class="animalinfo">
+        <f:if condition="{animal.type}">
+            <div class="animalinfo__label"><f:translate key="type" />:</div>
+            <div>{animal.type.title}</div>
+        </f:if>
+
+        <f:if condition="{animal.breed}">
+            <div class="animalinfo__label"><f:translate key="breed" />:</div>
+            <div>{animal.breed}</div>
+        </f:if>
+
+        <f:if condition="{animal.gender}">
+            <div class="animalinfo__label"><f:translate key="gender" />:</div>
+            <div>
+                <f:switch expression="{animal.gender}">
+                    <f:case value="1"><f:translate key="male" /></f:case>
+                    <f:case value="2"><f:translate key="female" /></f:case>
+                    <f:defaultCase><f:translate key="unknown" /></f:defaultCase>
+                </f:switch>
+            </div>
+        </f:if>
+
+        <f:if condition="{animal.age}">
+            <div class="animalinfo__label"><f:translate key="age" />:</div>
+            <div>{animal.age}</div>
+        </f:if>
+
+        <f:if condition="{animal.neutered}">
+            <div class="animalinfo__label"><f:translate key="neutered" />:</div>
+            <div>
+                <f:switch expression="{animal.neutered}">
+                    <f:case value="1"><f:translate key="yes" /></f:case>
+                    <f:case value="2"><f:translate key="no" /></f:case>
+                    <f:defaultCase><f:translate key="unknown" /></f:defaultCase>
+                </f:switch>
+            </div>
+        </f:if>
+
+        <f:if condition="{animal.arrivalDate}">
+            <div class="animalinfo__label"><f:translate key="arrivalDate" />:</div>
+            <div>
+                <f:format.date date="{animal.arrivalDate}" pattern="MMM yyyy"/>
+            </div>
+        </f:if>
+
+    </div>
+</div>
+
+
+<f:if condition="{returnPid}">
+    <f:link.page pageUid="{returnPid}" class="btn btn__back">
+        <f:translate key="backToOverview" />
+    </f:link.page>
+</f:if>
+
+
+</html>

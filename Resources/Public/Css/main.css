@@ -1,0 +1,379 @@
+:root {
+    --animal-card-bg: var(--primary-color, rgb(119, 118, 116));
+    --animal-card-text: #ffffff;
+    --animal-button-bg: var(--color1, rgb(119, 118, 116));
+
+    --animal-card-radius: 25px;
+
+    --animal-icon-bg: rgba(255, 255, 255, 0.4);
+
+    --animal-warning-bg: rgba(231, 152, 152, 0.6);
+    --animal-notice-bg: rgba(240, 209, 141, 0.74);
+
+    --animal-hover-shadow: rgba(0, 0, 0, 0.12);
+
+    --animal-border-radius: 1.1rem;
+}
+
+.theme-brown {
+    --animal-card-bg: rgb(151, 111, 58);
+    --animal-button-bg: #624B2F;
+}
+
+.theme-blue {
+    --animal-card-bg: rgb(58, 111, 151);
+    --animal-button-bg: #2F5062;
+}
+
+.theme-green {
+    --animal-card-bg: rgb(74, 138, 99);
+    --animal-button-bg: #2F624B;
+}
+
+
+
+
+
+/* Übersicht */
+
+.animal__overview {
+
+    max-width: 1200px;
+    display: flex;
+    justify-content: left;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 20px;
+}
+
+
+.animal__overview a {
+
+    margin-bottom: 20px;
+    border-radius: var(--animal-card-radius);
+    overflow: hidden;
+    text-decoration: none;
+    flex-basis: 350px;
+    background-color: var(--animal-card-bg);
+
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+
+.animal__overview .animal {
+    position: relative;
+    line-height: 1.6;
+}
+
+
+.animal__overview .animal img {
+
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.animal__overview .animal h1 {
+
+    color: var(--animal-card-text);
+    background-color: var(--animal-card-bg);
+    font-weight: 700;
+    font-size: 1.4em;
+    text-align: center;
+    margin-bottom: 10px;
+
+    text-decoration: underline 3px var(--animal-card-text);
+
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+.animal .animalinfo {
+
+    margin-left: 15px;
+    margin-right: 15px;
+
+    font-size: 1.2em;
+    font-weight: 500;
+
+    color: var(--animal-card-text);
+
+    margin-bottom: 20px;
+}
+
+
+.animal__overview a:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 12px 35px var(--animal-hover-shadow);
+}
+
+
+
+/* Infos */
+
+.animalinfo {
+
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 20px;
+}
+
+
+.animalinfo__item {
+
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 10px;
+}
+
+
+.animalinfo__label {
+
+    font-weight: 700;
+}
+
+
+
+/* Icons */
+
+.gender__icon {
+
+    position: absolute;
+
+    top: 15px;
+    right: 10px;
+
+    z-index: 2;
+}
+
+
+.warning_notice__icons {
+
+    position: absolute;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    top: 15px;
+    left: 15px;
+
+    z-index: 2;
+}
+
+
+.warning_notice__icons svg {
+
+    background-color: var(--animal-icon-bg);
+
+    padding: 7px 3px;
+
+    border-radius: 30%;
+}
+
+
+
+/* Button */
+
+a.btn.btn__back {
+
+    border-radius: var(--animal-border-radius);
+
+    background-color: var(--animal-button-bg);
+
+    padding: 20px;
+
+    color: var(--animal-card-text);
+
+    text-decoration: none;
+
+    font-weight: 800;
+
+    display: inline-block;
+}
+
+
+
+/* Detail */
+
+.animal_detailview {
+
+    margin-bottom: 20px;
+}
+
+.animal_detailview h1 {
+
+    margin-bottom: 5px;
+    font-weight: 700;
+    font-size: 2em;
+}
+
+
+.animal_detailview img {
+
+    border-radius: var(--animal-border-radius);
+}
+
+
+.warning__detailview,
+.notice__detailview {
+
+    margin-bottom: 10px;
+}
+
+
+.warning__detailview p,
+.notice__detailview p {
+
+    margin: 0;
+
+    padding: 10px;
+
+    font-weight: 600;
+
+    border-radius: var(--animal-border-radius);
+
+    display: inline-block;
+}
+
+
+.warning__detailview p {
+
+    background-color: var(--animal-warning-bg);
+}
+
+
+.notice__detailview p {
+
+    background-color: var(--animal-notice-bg);
+}
+
+
+
+/* Galerie */
+
+.animal-gallery {
+
+    margin-bottom: 20px;
+
+    display: flex;
+}
+
+
+#animal-gallery__main img {
+
+    width: 100%;
+
+    max-height: 700px;
+
+    object-fit: cover;
+
+    border-radius: var(--animal-border-radius);
+}
+
+
+#animal-gallery__main {
+
+    border-radius: var(--animal-border-radius);
+
+    max-height: 700px;
+}
+
+
+.animal-gallery__thumbs {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 10px;
+
+    flex-wrap: wrap;
+
+    flex-direction: column;
+
+    margin: 10px;
+}
+
+
+.animal-gallery__thumbs img {
+
+    width: 120px;
+
+    height: 80px;
+
+    object-fit: cover;
+
+    border-radius: 0.8em;
+
+    cursor: pointer;
+
+    opacity: .7;
+
+    transition: .2s;
+}
+
+
+.animal-gallery__thumbs img:hover {
+
+    opacity: 1;
+
+    transform: scale(1.03);
+}
+
+
+.thumb.active {
+
+    outline: 3px solid var(--primary-color, white);
+
+    opacity: 1;
+}
+
+
+
+#mainImage {
+
+    width: 100%;
+
+    height: auto;
+
+    transition: opacity .5s ease-in-out;
+}
+
+
+#mainImage.fade {
+
+    opacity: 0;
+}
+
+
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+
+    .animal__overview {
+
+        justify-content: center;
+    }
+
+
+    .animal-gallery {
+
+        flex-direction: column;
+    }
+
+
+    .animal-gallery__thumbs {
+
+        flex-direction: row;
+    }
+
+}

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+    <file source-language="en" target-language="de" datatype="plaintext" original="messages" date="2026-07-03UTC13:47:110">
+        <header>
+            <authorName>Sarah</authorName>
+            <authorEmail>sarah.p.klose@proton.me</authorEmail>
+        </header>
+        <body>
+            <trans-unit id="yes">
+                <source>Yes</source>
+				<target>Ja</target>
+            </trans-unit>
+            <trans-unit id="no">
+                <source>No</source>
+				<target>Nein</target>
+            </trans-unit>
+            <trans-unit id="unknown">
+                <source>Unknown</source>
+				<target>Unbekannt</target>
+            </trans-unit>
+			<trans-unit id="gender">
+                <source>Gender</source>
+				<target>Geschlecht</target>
+            </trans-unit>
+            <trans-unit id="male">
+				<source>Male</source>
+				<target>Männlich</target>
+			</trans-unit>
+			<trans-unit id="female">
+				<source>Female</source>
+				<target>Weiblich</target>
+			</trans-unit>
+			<trans-unit id="type">
+				<source>Type</source>
+				<target>Tierart</target>
+			</trans-unit>
+			<trans-unit id="breed">
+				<source>Breed</source>
+				<target>Rasse</target>
+			</trans-unit>
+			<trans-unit id="age">
+				<source>Age</source>
+				<target>Alter</target>
+			</trans-unit>
+			<trans-unit id="birthday">
+				<source>Birthday</source>
+				<target>Geboren</target>
+			</trans-unit>
+			<trans-unit id="neutered">
+				<source>Neutered</source>
+				<target>Kastriert</target>
+			</trans-unit>
+			<trans-unit id="arrivalDate">
+				<source>Arrival Date</source>
+				<target>Bei uns seit</target>
+			</trans-unit>
+			<trans-unit id="backToOverview">
+				<source>Back to Overview</source>
+				<target>Zurück zur Übersicht</target>
+			</trans-unit>
+			<trans-unit id="name">
+				<source>Name</source>
+				<target>Name</target>
+			</trans-unit>
+			<trans-unit id="status">
+				<source>Status</source>
+				<target>Status</target>
+			</trans-unit>
+			<trans-unit id="description">
+				<source>Description</source>
+				<target>Beschreibung</target>
+			</trans-unit>
+			<trans-unit id="notice">
+				<source>Notice</source>
+				<target>Extrainfo</target>
+			</trans-unit>
+			<trans-unit id="warning">
+				<source>Warning</source>
+				<target>Warnung</target>
+			</trans-unit>
+			<trans-unit id="image">
+				<source>Image</source>
+				<target>Bild</target>
+			</trans-unit>
+			<trans-unit id="status_available">
+				<source>Available</source>
+				<target>Vermittelbar</target>
+			</trans-unit>
+			<trans-unit id="status_on_hold">
+				<source>On Hold</source>
+				<target>On Hold</target>
+			</trans-unit>
+			<trans-unit id="status_missing">
+				<source>Missing</source>
+				<target>Vermisst</target>
+			</trans-unit>
+			<trans-unit id="status_found">
+				<source>Found</source>
+				<target>Fundtier</target>
+			</trans-unit>
+			<trans-unit id="status_adopted">
+				<source>Adopted</source>
+				<target>Adoptiert</target>
+			</trans-unit>
+			<trans-unit id="status_deceased">
+				<source>Deceased</source>
+				<target>Verstorben</target>
+			</trans-unit>
+			<trans-unit id="year">
+				<source>Year</source>
+				<target>Jahr</target>
+			</trans-unit>
+			<trans-unit id="month">
+				<source>Month</source>
+				<target>Monat</target>
+			</trans-unit>
+			<trans-unit id="years">
+				<source>Years</source>
+				<target>Jahre</target>
+			</trans-unit>
+			<trans-unit id="months">
+				<source>Months</source>
+				<target>Monate</target>
+			</trans-unit>
+
+        </body>
+    </file>
+</xliff>
