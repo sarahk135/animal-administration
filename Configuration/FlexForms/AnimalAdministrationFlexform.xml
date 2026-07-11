@@ -20,7 +20,7 @@
                     </settings.animalType>
                     <settings.status>
                         <label>LLL:EXT:animal_administration/Resources/Private/Language/locallang_flexform.xlf:settings.status.label</label>
-                        <description>Es werden nur Tiere mit den ausgewählten Status angezeigt.</description>
+                        <description>LLL:EXT:animal_administration/Resources/Private/Language/locallang_flexform.xlf:settings.status.description</description>
                         <config>
                             <type>select</type>
                             <renderType>selectMultipleSideBySide</renderType>

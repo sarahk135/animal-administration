@@ -54,11 +54,6 @@ class AnimalController extends ActionController
     }
     public function showAction(Animal $animal, int $returnPid = 0): ResponseInterface
     {
-        $cObj = $this->request->getAttribute('currentContentObject');
-        $pageId = $cObj->data['pid'] ?? null;
-
-
-
         $this->view->assign('animal', $animal);
         $this->view->assign('returnPid', $returnPid);
 
